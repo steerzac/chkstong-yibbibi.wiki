@@ -1,6 +1,6 @@
 Welcome to the chkstong-yibbibi wiki!
 
-## stanford-tensorflow-tutorials
+# stanford-tensorflow-tutorials
 This repository contains code examples for the course CS 20: TensorFlow for Deep Learning Research. 
 It will be updated as the class progresses. 
 Detailed syllabus and lecture notes can be found here.
